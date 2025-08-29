@@ -1,0 +1,50 @@
+.hero-main {
+  
+    color: white;
+    
+    background: url('../../assets/images/banner-bg.jpg') no-repeat top right /cover;
+    border-radius: var(--distance-secondary);
+    padding: var(--distance-primary);
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+
+
+.hero-title {
+  font-size: 60px;
+  text-transform: uppercase;
+  margin-bottom: var(--distance-secondary);
+  font-weight: var(--font-weiht-bold);
+}
+
+
+.hero-title em{
+    font-style: normal;
+    color: var(--color-accent);
+}
+
+.hero-subtitle {
+  font-size: 20px;
+    color: var(--color-light);
+    font-weight: var(--font-weiht-normal);
+  margin-bottom: var(--distance-secondary);
+}
+
+.main-button {
+  margin-top: var(--distance-primary);
+}
+
+.main-button a {
+  background-color: var(--color-accent);
+  color: black;
+  padding: 1rem 2rem;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.main-button a:hover {
+  background-color: violet;
+}

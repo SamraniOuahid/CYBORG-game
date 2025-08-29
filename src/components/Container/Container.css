@@ -1,0 +1,6 @@
+.main-container{
+    padding: var(--distance-primary);
+    background-color: var(--color-dark);
+    border-radius: var(--distance-secondary);
+    color: var(--color-light);
+}

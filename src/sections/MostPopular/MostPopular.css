@@ -1,0 +1,11 @@
+.section-wrapper{
+    padding: var(--distance-primary);
+        background-color: var(--color-darkest);
+        border-radius: var(--distance-secondary);
+        color: var(--color-light);
+        margin-top: var(--distance-primary);
+}
+.section-header h4{
+    font-size: 36px;
+    font-weight: var(--font-weiht-bold);
+}
